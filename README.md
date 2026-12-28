@@ -46,8 +46,6 @@ This project builds a cloud-to-BI data pipeline using agricultural seasonal data
 - **ETL & BI:** Microsoft Power BI Desktop & Power Query
 
 ## Files
-- `*.pbix` — Power BI report file
-- `Data.png` — Power Query transformation view
 - `S3 Bucket.png` — AWS S3 upload confirmation
 - `Integration.jpg` — Snowflake storage integration & DDL script
 - `S1.png`–`S4.png` — Dashboard preview images (Rainfall, Temperature, Humidity, Yield)
